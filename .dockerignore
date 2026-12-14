@@ -1,0 +1,9 @@
+node_modules
+dist
+.angular
+.git
+.github
+.vscode
+coverage
+docs
+*:Zone.Identifier
