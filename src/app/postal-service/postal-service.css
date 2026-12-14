@@ -92,6 +92,14 @@
     color: var(--mat-sys-on-surface-variant);
 }
 
+.github-link {
+    color: var(--mat-sys-on-surface-variant);
+}
+
+.github-link:hover {
+    color: var(--mat-sys-on-surface);
+}
+
 .journey--paused .stage,
 .journey--paused .house {
     filter: saturate(0.4);
