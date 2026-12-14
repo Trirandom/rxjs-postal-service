@@ -172,12 +172,7 @@
 /* Send on its own row, Error and Complete side by side under it */
 .press {
     display: grid;
-    grid-template-columns: 1fr 1fr;
     gap: 0.5rem;
-}
-
-.press__send {
-    grid-column: 1 / -1;
 }
 
 .press button {
@@ -192,7 +187,6 @@
 }
 
 .press__closed {
-    grid-column: 1 / -1;
     margin: 0;
     font: var(--mat-sys-body-small);
     color: var(--mat-sys-on-surface-variant);
